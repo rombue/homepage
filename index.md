@@ -51,7 +51,7 @@ You can best reach me <a href="mailto:romain.buechi@unige.ch">here</a>.
 **Über Variablen und Entscheidbarkeit**<br>
 Karl Alber 2026 (406&nbsp;pp.)<br>
 [Request PDF](mailto:romain.buechi@unige.ch?subject=PDF%20Access%20Request:%20Ueber%20Variablen) | 
-[Book](https://www.nomos-shop.de/de/p/ueber-variablen-und-entscheidbarkeit-978-3-495-98706-3) | 
+[DOI](https://doi.org/10.5771/9783495987070) | 
 [BibTex](./assets/papers/RB-2026-bibtex.bib)
 
 **Intuitions in the Mathematical Practice of Conjecturing**<br>
