@@ -50,7 +50,7 @@ You can best reach me <a href="mailto:romain.buechi@unige.ch">here</a>.
 
 **Über Variablen und Entscheidbarkeit**<br>
 Karl Alber 2026 (406&nbsp;pp.)<br>
-[Request PDF](mailto:romain.buechi@unige.ch?subject=PDF%20Access%20Request:%20Ueber%20Variablen) | 
+[PDF](./assets/papers/RB-2026-UeberVariablenUndEntscheidbarkeit.pdf) | 
 [DOI](https://doi.org/10.5771/9783495987070) | 
 [BibTex](./assets/papers/RB-2026-bibtex.bib)
 
